@@ -86,13 +86,13 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL – Voltage measurements
 
-![Uploading image.png…]()
+<img width="1022" height="157" alt="image" src="https://github.com/user-attachments/assets/1e5536b0-3ad1-4cc4-9cf3-62e19ca55786" />
 
 
 ### B. KCL – Current measurements
+<img width="1022" height="157" alt="image" src="https://github.com/user-attachments/assets/8477514b-7651-497b-b3a9-3dd2b0f25c0b" />
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-![Uploading image.png…]()
+
 
 
 ## CALCULATIONS
