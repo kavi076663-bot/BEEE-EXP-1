@@ -1,8 +1,8 @@
 " />## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** |v.kaiarasu  | **Reg. No.:** | 212225230132 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 30.10.2026 | **Batch / Section:** |26OD2200 |
 
 ---
 
